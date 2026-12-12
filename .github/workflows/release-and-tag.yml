@@ -3,8 +3,10 @@ name: Create new release on version bump
 permissions:
   contents: write
 
+# Disabled in Radon: it would tag releases from Helium-derived version numbers.
+# Re-enable once Radon has its own versioning.
 on:
-  push: { branches: ["main"] }
+  workflow_dispatch:
 
 jobs:
   check-release:

@@ -901,8 +901,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
-    "source": "Radon Setup",
-    "message": "Radon-ի կարգավորում"
+    "source": "Helium Setup",
+    "message": "Helium-ի կարգավորում"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
@@ -916,18 +916,18 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TITLE",
-    "source": "Radon Partner",
-    "message": "Radon-ի գործընկեր"
+    "source": "Helium Partner",
+    "message": "Helium-ի գործընկեր"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TOOLTIP",
-    "source": "Paying for this service will support the development of Radon.",
-    "message": "Այս ծառայության համար վճարելը կաջակցի Radon-ի զարգացմանը։"
+    "source": "Paying for this service will support the development of Helium.",
+    "message": "Այս ծառայության համար վճարելը կաջակցի Helium-ի զարգացմանը։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
-    "source": "Meet Radon",
-    "message": "Ծանոթացեք Radon-ի հետ"
+    "source": "Meet Helium",
+    "message": "Ծանոթացեք Helium-ի հետ"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -951,7 +951,7 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
-    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Radon will not make any web requests.",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Helium will not make any web requests.",
     "message": "Helium-ի ծառայությունները տրամադրում են լրացուցիչ գործառույթներ, ինչպիսիք են՝ ընդլայնումների ներբեռնումը, բնիկ !bangs-երը, զտիչ ցուցակների թարմացումները և զննարկչի թարմացումները։ Անջատված վիճակում այս գործառույթներից ոչ մեկը չի աշխատի, բայց Helium-ը ոչ մի վեբ հարցում չի կատարի։"
   },
   {
@@ -961,8 +961,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
-    "source": "Radon will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Radon-ը կբեռնի bangs-երի ցուցակ, որոնք օգնում են ձեզ ավելի արագ զննարկել համացանցը, օրինակ՝ !w կամ !gh։ Անջատված վիճակում bangs-երը չեն աշխատի։"
+    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Helium-ը կբեռնի bangs-երի ցուցակ, որոնք օգնում են ձեզ ավելի արագ զննարկել համացանցը, օրինակ՝ !w կամ !gh։ Անջատված վիճակում bangs-երը չեն աշխատի։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -971,8 +971,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
-    "source": "When enabled, Radon will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "Միացված վիճակում Radon-ը ձեր գաղտնիությունը պաշտպանելու համար ընդլայնումների ներբեռնումներն ու թարմացումները կփոխանցի պրոքսիով։ Անջատված վիճակում ընդլայնումների ներբեռնումն ու թարմացումը չեն աշխատի։"
+    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Միացված վիճակում Helium-ը ձեր գաղտնիությունը պաշտպանելու համար ընդլայնումների ներբեռնումներն ու թարմացումները կփոխանցի պրոքսիով։ Անջատված վիճակում ընդլայնումների ներբեռնումն ու թարմացումը չեն աշխատի։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -981,8 +981,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
-    "source": "Radon will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Radon. Optional filter lists will be requested without proxying.",
-    "message": "Radon-ը կբեռնի թարմ զտիչ ցուցակներ uBlock Origin-ի համար։ Ցուցակների բոլոր հարցումները փոխանցվում են պրոքսիով՝ ձեր գաղտնիությունը պաշտպանելու համար։ Անջատված վիճակում լռելյայն զտիչ ցուցակները կբեռնվեն տեղական պահոցից, որոնք թարմացվում են միայն Radon-ի հետ միասին։ Կամընտիր զտիչ ցուցակները կպահանջվեն առանց պրոքսիի։"
+    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
+    "message": "Helium-ը կբեռնի թարմ զտիչ ցուցակներ uBlock Origin-ի համար։ Ցուցակների բոլոր հարցումները փոխանցվում են պրոքսիով՝ ձեր գաղտնիությունը պաշտպանելու համար։ Անջատված վիճակում լռելյայն զտիչ ցուցակները կբեռնվեն տեղական պահոցից, որոնք թարմացվում են միայն Helium-ի հետ միասին։ Կամընտիր զտիչ ցուցակները կպահանջվեն առանց պրոքսիի։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -991,8 +991,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
-    "source": "Radon will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Radon-ը ինքնաշխատ կստուգի թարմացումների առկայությունը և կտեղադրի դրանք։ Սա ներառում է զննարկչի և բաղադրիչների թարմացումները։ Խորհուրդ ենք տալիս այս կարգավորումը միացված պահել՝ ապահովելու համար, որ դուք ստանաք վերջին գործառույթներն ու անվտանգության թարմացումները։"
+    "source": "Helium will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Helium-ը ինքնաշխատ կստուգի թարմացումների առկայությունը և կտեղադրի դրանք։ Սա ներառում է զննարկչի և բաղադրիչների թարմացումները։ Խորհուրդ ենք տալիս այս կարգավորումը միացված պահել՝ ապահովելու համար, որ դուք ստանաք վերջին գործառույթներն ու անվտանգության թարմացումները։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
@@ -1001,8 +1001,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
-    "source": "Radon will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Radon package updates at least every week.",
-    "message": "Radon-ը ինքնաշխատ կստուգի բաղադրիչների թարմացումների առկայությունը և կտեղադրի դրանք։ Խորհուրդ ենք տալիս այս կարգավորումը միացված պահել։ Linux-ում զննարկչի թարմացումները կառավարվում են ձեր դիստրիբուտիվի փաթեթների կառավարիչով։ Խնդրում ենք Radon-ի փաթեթի թարմացումները ստուգել առնվազն շաբաթը մեկ։"
+    "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
+    "message": "Helium-ը ինքնաշխատ կստուգի բաղադրիչների թարմացումների առկայությունը և կտեղադրի դրանք։ Խորհուրդ ենք տալիս այս կարգավորումը միացված պահել։ Linux-ում զննարկչի թարմացումները կառավարվում են ձեր դիստրիբուտիվի փաթեթների կառավարիչով։ Խնդրում ենք Helium-ի փաթեթի թարմացումները ստուգել առնվազն շաբաթը մեկ։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1011,8 +1011,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
-    "source": "Radon will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Radon-ը ըստ պահանջի կբեռնի ուղղագրության ստուգման համար օգտագործվող բառարանային ֆայլերը։ Անջատված վիճակում ուղղագրության ստուգումը չի աշխատի։"
+    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Helium-ը ըստ պահանջի կբեռնի ուղղագրության ստուգման համար օգտագործվող բառարանային ֆայլերը։ Անջատված վիճակում ուղղագրության ստուգումը չի աշխատի։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
@@ -1021,7 +1021,7 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Radon settings.",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Դուք կարող եք հյուրընկալել Helium-ի ծառայությունների ձեր սեփական օրինակը և ձեր զննարկչում այն օգտագործել նախապես հյուրընկալված սերվերի փոխարեն։ Եթե ունեք այդպիսին, կարող եք այն նշել Helium-ի կարգավորումներում։"
   },
   {
@@ -1041,8 +1041,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_CUSTOM",
-    "source": "A custom search engine. Its privacy wasn't verified by Radon.",
-    "message": "Հատուկ որոնիչ։ Դրա գաղտնիությունը չի ստուգվել Radon-ի կողմից։"
+    "source": "A custom search engine. Its privacy wasn't verified by Helium.",
+    "message": "Հատուկ որոնիչ։ Դրա գաղտնիությունը չի ստուգվել Helium-ի կողմից։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_BING",
@@ -1056,18 +1056,18 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
-    "source": "Ready to switch to Radon?",
-    "message": "Պատրա՞ստ եք անցնել Radon-ին։"
+    "source": "Ready to switch to Helium?",
+    "message": "Պատրա՞ստ եք անցնել Helium-ին։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
-    "source": "Make Radon my default browser.",
-    "message": "Դարձնել Radon-ը իմ լռելյայն զննարկիչը։"
+    "source": "Make Helium my default browser.",
+    "message": "Դարձնել Helium-ը իմ լռելյայն զննարկիչը։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
-    "source": "Just trying Radon for now.",
-    "message": "Առայժմ պարզապես փորձում եմ Radon-ը։"
+    "source": "Just trying Helium for now.",
+    "message": "Առայժմ պարզապես փորձում եմ Helium-ը։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1336,8 +1336,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Radon to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Կարգավորեք Radon-ը ձեր ճաշակով և ներմուծեք տվյալներ այլ զննարկիչներից։ Հարմարեցրեք այն ձեզ կամ անմիջապես անցեք զննարկմանը։"
+    "source": "Configure Helium to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Կարգավորեք Helium-ը ձեր ճաշակով և ներմուծեք տվյալներ այլ զննարկիչներից։ Հարմարեցրեք այն ձեզ կամ անմիջապես անցեք զննարկմանը։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
@@ -1346,8 +1346,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
-    "source": "The setup is complete, thank you for choosing Radon. Time to enjoy the internet again.",
-    "message": "Կարգավորումն ավարտված է, շնորհակալություն Radon-ն ընտրելու համար։ Ժամանակն է կրկին վայելելու համացանցը։"
+    "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
+    "message": "Կարգավորումն ավարտված է, շնորհակալություն Helium-ն ընտրելու համար։ Ժամանակն է կրկին վայելելու համացանցը։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1361,13 +1361,13 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
-    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Radon by default?",
-    "message": "Ավելի լավ գաղտնիություն, արագություն և հարմարավետություն։ Այս ամենը՝ մեկ սեղմումով։ Ցանկանո՞ւմ եք, որ հղումները լռելյայն բացվեն Radon-ում։"
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Helium by default?",
+    "message": "Ավելի լավ գաղտնիություն, արագություն և հարմարավետություն։ Այս ամենը՝ մեկ սեղմումով։ Ցանկանո՞ւմ եք, որ հղումները լռելյայն բացվեն Helium-ում։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
-    "source": "Radon doesn't have a built-in password manager. Would you like to install one from the Web Store?",
-    "message": "Radon-ը չունի ներկառուցված գաղտնաբառերի կառավարիչ։ Ցանկանո՞ւմ եք տեղադրել այն Web Store-ից։"
+    "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Helium-ը չունի ներկառուցված գաղտնաբառերի կառավարիչ։ Ցանկանո՞ւմ եք տեղադրել այն Web Store-ից։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1381,8 +1381,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
-    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Radon without extra configuration.",
-    "message": "Հայտնի, վճարովի և փակ կոդով գաղտնաբառերի կառավարիչ։ Առաջարկում է տվյալների պահպանում Եվրոպայում կամ ԱՄՆ-ում։ Առանց լրացուցիչ կարգավորման կարող է ճիշտ չաշխատել Radon-ի հետ։"
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
+    "message": "Հայտնի, վճարովի և փակ կոդով գաղտնաբառերի կառավարիչ։ Առաջարկում է տվյալների պահպանում Եվրոպայում կամ ԱՄՆ-ում։ Առանց լրացուցիչ կարգավորման կարող է ճիշտ չաշխատել Helium-ի հետ։"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

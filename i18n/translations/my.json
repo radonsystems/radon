@@ -901,8 +901,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
-    "source": "Radon Setup",
-    "message": "Radon ကို စနစ်ထည့်သွင်းခြင်း"
+    "source": "Helium Setup",
+    "message": "Helium ကို စနစ်ထည့်သွင်းခြင်း"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
@@ -916,18 +916,18 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TITLE",
-    "source": "Radon Partner",
-    "message": "Radon မိတ်ဖက်"
+    "source": "Helium Partner",
+    "message": "Helium မိတ်ဖက်"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TOOLTIP",
-    "source": "Paying for this service will support the development of Radon.",
-    "message": "ဤဝန်ဆောင်မှုအတွက် ငွေပေးချေခြင်းသည် Radon ၏ ဖွံ့ဖြိုးတိုးတက်မှုကို ပံ့ပိုးပေးပါမည်။"
+    "source": "Paying for this service will support the development of Helium.",
+    "message": "ဤဝန်ဆောင်မှုအတွက် ငွေပေးချေခြင်းသည် Helium ၏ ဖွံ့ဖြိုးတိုးတက်မှုကို ပံ့ပိုးပေးပါမည်။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
-    "source": "Meet Radon",
-    "message": "Radon ကို တွေ့ဆုံပါ"
+    "source": "Meet Helium",
+    "message": "Helium ကို တွေ့ဆုံပါ"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -951,7 +951,7 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
-    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Radon will not make any web requests.",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Helium will not make any web requests.",
     "message": "Helium ဝန်ဆောင်မှုများသည် အိတ်စတန်းရှင်း ဒေါင်းလုဒ်များ၊ မူရင်း !bangs များ၊ စစ်ထုတ်စာရင်း အပ်ဒိတ်များနှင့် ဘရောက်ဇာ အပ်ဒိတ်များကဲ့သို့ ထပ်ဆောင်း လုပ်ဆောင်ချက်များကို ပေးပါသည်။ ပိတ်ထားသည့်အခါ ဤအင်္ဂါရပ်များ တစ်ခုမျှ အလုပ်လုပ်မည်မဟုတ်သော်လည်း Helium သည် မည်သည့် ဝဘ်တောင်းဆိုမှုမျှ ပြုလုပ်မည်မဟုတ်ပါ။"
   },
   {
@@ -961,8 +961,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
-    "source": "Radon will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Radon သည် !w သို့မဟုတ် !gh ကဲ့သို့ အင်တာနက်ကို ပိုမြန်စွာ ကြည့်ရှုစေရန် ကူညီပေးသည့် bangs စာရင်းကို ရယူပါမည်။ ပိတ်ထားသည့်အခါ bangs များ အလုပ်လုပ်မည်မဟုတ်ပါ။"
+    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Helium သည် !w သို့မဟုတ် !gh ကဲ့သို့ အင်တာနက်ကို ပိုမြန်စွာ ကြည့်ရှုစေရန် ကူညီပေးသည့် bangs စာရင်းကို ရယူပါမည်။ ပိတ်ထားသည့်အခါ bangs များ အလုပ်လုပ်မည်မဟုတ်ပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -971,8 +971,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
-    "source": "When enabled, Radon will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "ဖွင့်ထားသည့်အခါ Radon သည် သင့်ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ရန် အိတ်စတန်းရှင်း ဒေါင်းလုဒ်များနှင့် အပ်ဒိတ်များကို ပရောက်စီပြုလုပ်ပါမည်။ ပိတ်ထားသည့်အခါ အိတ်စတန်းရှင်းများ ဒေါင်းလုဒ်လုပ်ခြင်းနှင့် အပ်ဒိတ်လုပ်ခြင်း အလုပ်လုပ်မည်မဟုတ်ပါ။"
+    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "ဖွင့်ထားသည့်အခါ Helium သည် သင့်ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ရန် အိတ်စတန်းရှင်း ဒေါင်းလုဒ်များနှင့် အပ်ဒိတ်များကို ပရောက်စီပြုလုပ်ပါမည်။ ပိတ်ထားသည့်အခါ အိတ်စတန်းရှင်းများ ဒေါင်းလုဒ်လုပ်ခြင်းနှင့် အပ်ဒိတ်လုပ်ခြင်း အလုပ်လုပ်မည်မဟုတ်ပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -981,8 +981,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
-    "source": "Radon will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Radon. Optional filter lists will be requested without proxying.",
-    "message": "Radon သည် uBlock Origin အတွက် စစ်ထုတ်စာရင်း အသစ်များကို ရယူပါမည်။ စာရင်းများသို့ တောင်းဆိုမှုအားလုံးကို သင့်ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ရန် ပရောက်စီပြုလုပ်ထားသည်။ ပိတ်ထားသည့်အခါ ပုံသေ စစ်ထုတ်စာရင်းများကို local storage မှ တင်ပါမည်၊ ၎င်းတို့ကို Radon နှင့်အတူသာ အပ်ဒိတ်လုပ်ပါသည်။ ရွေးချယ်နိုင်သော စစ်ထုတ်စာရင်းများကို ပရောက်စီမပြုလုပ်ဘဲ တောင်းဆိုပါမည်။"
+    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
+    "message": "Helium သည် uBlock Origin အတွက် စစ်ထုတ်စာရင်း အသစ်များကို ရယူပါမည်။ စာရင်းများသို့ တောင်းဆိုမှုအားလုံးကို သင့်ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ရန် ပရောက်စီပြုလုပ်ထားသည်။ ပိတ်ထားသည့်အခါ ပုံသေ စစ်ထုတ်စာရင်းများကို local storage မှ တင်ပါမည်၊ ၎င်းတို့ကို Helium နှင့်အတူသာ အပ်ဒိတ်လုပ်ပါသည်။ ရွေးချယ်နိုင်သော စစ်ထုတ်စာရင်းများကို ပရောက်စီမပြုလုပ်ဘဲ တောင်းဆိုပါမည်။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -991,8 +991,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
-    "source": "Radon will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Radon သည် အပ်ဒိတ်များကို အလိုအလျောက် စစ်ဆေးပြီး ထည့်သွင်းပါမည်။ ၎င်းတွင် ဘရောက်ဇာနှင့် အစိတ်အပိုင်း အပ်ဒိတ်များ ပါဝင်သည်။ နောက်ဆုံး အင်္ဂါရပ်များနှင့် လုံခြုံရေး အပ်ဒိတ်များ ရရှိစေရန် ဤဆက်တင်ကို ဖွင့်ထားရန် အကြံပြုပါသည်။"
+    "source": "Helium will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Helium သည် အပ်ဒိတ်များကို အလိုအလျောက် စစ်ဆေးပြီး ထည့်သွင်းပါမည်။ ၎င်းတွင် ဘရောက်ဇာနှင့် အစိတ်အပိုင်း အပ်ဒိတ်များ ပါဝင်သည်။ နောက်ဆုံး အင်္ဂါရပ်များနှင့် လုံခြုံရေး အပ်ဒိတ်များ ရရှိစေရန် ဤဆက်တင်ကို ဖွင့်ထားရန် အကြံပြုပါသည်။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
@@ -1001,8 +1001,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
-    "source": "Radon will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Radon package updates at least every week.",
-    "message": "Radon သည် အစိတ်အပိုင်း အပ်ဒိတ်များကို အလိုအလျောက် စစ်ဆေးပြီး ထည့်သွင်းပါမည်။ ဤဆက်တင်ကို ဖွင့်ထားရန် အကြံပြုပါသည်။ Linux တွင် ဘရောက်ဇာ အပ်ဒိတ်များကို သင့် distro ၏ package manager က ကိုင်တွယ်ပါသည်။ Radon package အပ်ဒိတ်များကို အနည်းဆုံး တစ်ပတ်လျှင်တစ်ကြိမ် စစ်ဆေးပါ။"
+    "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
+    "message": "Helium သည် အစိတ်အပိုင်း အပ်ဒိတ်များကို အလိုအလျောက် စစ်ဆေးပြီး ထည့်သွင်းပါမည်။ ဤဆက်တင်ကို ဖွင့်ထားရန် အကြံပြုပါသည်။ Linux တွင် ဘရောက်ဇာ အပ်ဒိတ်များကို သင့် distro ၏ package manager က ကိုင်တွယ်ပါသည်။ Helium package အပ်ဒိတ်များကို အနည်းဆုံး တစ်ပတ်လျှင်တစ်ကြိမ် စစ်ဆေးပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1011,8 +1011,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
-    "source": "Radon will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Radon သည် တောင်းဆိုသည့်အခါ စာလုံးပေါင်း စစ်ဆေးရာတွင် အသုံးပြုသော အဘိဓာန်ဖိုင်များကို ရယူပါမည်။ ပိတ်ထားသည့်အခါ စာလုံးပေါင်း စစ်ဆေးခြင်း အလုပ်လုပ်မည်မဟုတ်ပါ။"
+    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Helium သည် တောင်းဆိုသည့်အခါ စာလုံးပေါင်း စစ်ဆေးရာတွင် အသုံးပြုသော အဘိဓာန်ဖိုင်များကို ရယူပါမည်။ ပိတ်ထားသည့်အခါ စာလုံးပေါင်း စစ်ဆေးခြင်း အလုပ်လုပ်မည်မဟုတ်ပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
@@ -1021,7 +1021,7 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Radon settings.",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
     "message": "Helium ဝန်ဆောင်မှုများ၏ သင့်ကိုယ်ပိုင် instance ကို host လုပ်ပြီး ကြိုတင် host လုပ်ထားသော ဆာဗာအစား သင့်ဘရောက်ဇာတွင် အသုံးပြုနိုင်ပါသည်။ သင့်တွင် တစ်ခုရှိပါက ၎င်းကို Helium ဆက်တင်များတွင် သတ်မှတ်နိုင်ပါသည်။"
   },
   {
@@ -1041,8 +1041,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_CUSTOM",
-    "source": "A custom search engine. Its privacy wasn't verified by Radon.",
-    "message": "စိတ်ကြိုက် ရှာဖွေရေး အင်ဂျင်။ ၎င်း၏ ကိုယ်ရေးလုံခြုံမှုကို Radon က အတည်မပြုထားပါ။"
+    "source": "A custom search engine. Its privacy wasn't verified by Helium.",
+    "message": "စိတ်ကြိုက် ရှာဖွေရေး အင်ဂျင်။ ၎င်း၏ ကိုယ်ရေးလုံခြုံမှုကို Helium က အတည်မပြုထားပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_BING",
@@ -1056,18 +1056,18 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
-    "source": "Ready to switch to Radon?",
-    "message": "Radon သို့ ပြောင်းရန် အသင့်ဖြစ်ပြီလား။"
+    "source": "Ready to switch to Helium?",
+    "message": "Helium သို့ ပြောင်းရန် အသင့်ဖြစ်ပြီလား။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
-    "source": "Make Radon my default browser.",
-    "message": "Radon ကို ကျွန်ုပ်၏ ပုံသေ ဘရောက်ဇာ ဖြစ်စေပါ။"
+    "source": "Make Helium my default browser.",
+    "message": "Helium ကို ကျွန်ုပ်၏ ပုံသေ ဘရောက်ဇာ ဖြစ်စေပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
-    "source": "Just trying Radon for now.",
-    "message": "ယခုအတွက် Radon ကို စမ်းသုံးနေခြင်းသာ ဖြစ်သည်။"
+    "source": "Just trying Helium for now.",
+    "message": "ယခုအတွက် Helium ကို စမ်းသုံးနေခြင်းသာ ဖြစ်သည်။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1336,8 +1336,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Radon to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Radon ကို သင့်စိတ်ကြိုက် သတ်မှတ်ပြီး အခြားဘရောက်ဇာများမှ ဒေတာ တင်သွင်းပါ။ ကိုယ်ပိုင်အိမ်လို သက်သောင့်သက်သာ ဖြစ်အောင် ပြင်ဆင်ပါ သို့မဟုတ် ဝဘ်ကို ချက်ချင်း စတင်ကြည့်ရှုပါ။"
+    "source": "Configure Helium to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Helium ကို သင့်စိတ်ကြိုက် သတ်မှတ်ပြီး အခြားဘရောက်ဇာများမှ ဒေတာ တင်သွင်းပါ။ ကိုယ်ပိုင်အိမ်လို သက်သောင့်သက်သာ ဖြစ်အောင် ပြင်ဆင်ပါ သို့မဟုတ် ဝဘ်ကို ချက်ချင်း စတင်ကြည့်ရှုပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
@@ -1346,8 +1346,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
-    "source": "The setup is complete, thank you for choosing Radon. Time to enjoy the internet again.",
-    "message": "စတင်သတ်မှတ်ခြင်း ပြီးစီးပါပြီ။ Radon ကို ရွေးချယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။ အင်တာနက်ကို ပြန်လည်ပျော်ရွှင်စွာ အသုံးပြုရမည့်အချိန် ရောက်ပါပြီ။"
+    "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
+    "message": "စတင်သတ်မှတ်ခြင်း ပြီးစီးပါပြီ။ Helium ကို ရွေးချယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။ အင်တာနက်ကို ပြန်လည်ပျော်ရွှင်စွာ အသုံးပြုရမည့်အချိန် ရောက်ပါပြီ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1361,13 +1361,13 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
-    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Radon by default?",
-    "message": "ပိုမိုကောင်းမွန်သော ကိုယ်ရေးလုံခြုံမှု၊ မြန်နှုန်းနှင့် သက်သောင့်သက်သာရှိမှု။ တစ်ချက်နှိပ်ရုံဖြင့် အားလုံး ရရှိနိုင်ပါသည်။ လင့်များကို Radon တွင် ပုံမှန်အတိုင်း ဖွင့်စေလိုပါသလား။"
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Helium by default?",
+    "message": "ပိုမိုကောင်းမွန်သော ကိုယ်ရေးလုံခြုံမှု၊ မြန်နှုန်းနှင့် သက်သောင့်သက်သာရှိမှု။ တစ်ချက်နှိပ်ရုံဖြင့် အားလုံး ရရှိနိုင်ပါသည်။ လင့်များကို Helium တွင် ပုံမှန်အတိုင်း ဖွင့်စေလိုပါသလား။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
-    "source": "Radon doesn't have a built-in password manager. Would you like to install one from the Web Store?",
-    "message": "Radon တွင် အသင့်ပါသော စကားဝှက် မန်နေဂျာ မရှိပါ။ Web Store မှ တစ်ခု ထည့်သွင်းလိုပါသလား။"
+    "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Helium တွင် အသင့်ပါသော စကားဝှက် မန်နေဂျာ မရှိပါ။ Web Store မှ တစ်ခု ထည့်သွင်းလိုပါသလား။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1381,8 +1381,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
-    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Radon without extra configuration.",
-    "message": "အရေပန်းစားပြီး ငွေပေးချေရသော၊ closed-source စကားဝှက် မန်နေဂျာ။ ဒေတာကို ဥရောပ သို့မဟုတ် အမေရိကန်တွင် သိမ်းဆည်းနိုင်သည်။ ထပ်ဆောင်းသတ်မှတ်မှုများ မပြုလုပ်ပါက Radon နှင့် မှန်ကန်စွာ အလုပ်မလုပ်နိုင်ပါ။"
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
+    "message": "အရေပန်းစားပြီး ငွေပေးချေရသော၊ closed-source စကားဝှက် မန်နေဂျာ။ ဒေတာကို ဥရောပ သို့မဟုတ် အမေရိကန်တွင် သိမ်းဆည်းနိုင်သည်။ ထပ်ဆောင်းသတ်မှတ်မှုများ မပြုလုပ်ပါက Helium နှင့် မှန်ကန်စွာ အလုပ်မလုပ်နိုင်ပါ။"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",
