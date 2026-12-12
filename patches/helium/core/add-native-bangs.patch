@@ -604,7 +604,7 @@
 +++ b/chrome/app/settings_strings.grdp
 @@ -1685,6 +1685,12 @@
      <message name="IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION" desc="Description of the toggle for enabling/disabling of downloading and proxying extensions">
-       When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.
+       When enabled, Radon will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.
      </message>
 +    <message name="IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE" desc="Toggle for enabling/disabling of downloading bangs">
 +      Allow downloading the !bangs list
