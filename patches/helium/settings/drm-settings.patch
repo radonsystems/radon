@@ -14,7 +14,7 @@
 +      This applies to all profiles. If Widevine DRM is installed, turning this off deletes it. You'll be asked before it's downloaded again.
 +    </message>
 +    <message name="IDS_SETTINGS_HELIUM_DRM_DESCRIPTION" desc="Description of the Widevine DRM site permission section on the protected content settings page. Widevine is a product name.">
-+      Some streaming sites need Widevine to play protected video and audio. Helium downloads it the first time you allow a site to use it.
++      Some streaming sites need Widevine to play protected video and audio. Radon downloads it the first time you allow a site to use it.
 +    </message>
 +    <message name="IDS_SETTINGS_HELIUM_DRM_ASK" desc="Label for the ask-before-use option of the Widevine DRM site permission.">
 +      Sites can ask to use Widevine

@@ -929,7 +929,7 @@
    <int value="146" label="Inline cue menu"/>
    <int value="147" label="Suspicious site warning data"/>
    <int value="148" label="WebAuthn ambient sign-in data"/>
-+  <int value="1000" label="Helium Noise"/>
++  <int value="1000" label="Radon Noise"/>
  </enum>
  
  <!-- LINT.ThenChange(//components/content_settings/core/common/content_settings_uma_constants.h:kContentSettingsTypeToHistogramValue) -->

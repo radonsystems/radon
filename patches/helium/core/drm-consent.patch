@@ -60,7 +60,7 @@
    <int value="146" label="Inline cue menu"/>
    <int value="147" label="Suspicious site warning data"/>
    <int value="148" label="WebAuthn ambient sign-in data"/>
-+  <int value="999" label="Helium DRM"/>
++  <int value="999" label="Radon DRM"/>
    <int value="1000" label="Helium Noise"/>
  </enum>
  

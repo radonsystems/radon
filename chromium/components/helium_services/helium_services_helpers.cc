@@ -28,7 +28,9 @@ namespace helium {
 #endif
 
 #if defined(UPDATES_SUPPORTED)
-constexpr std::string_view kUpdateBaseUrl = "https://updates.helium.computer/";
+// Radon has no update server yet. Do not point this at Helium: it would replace
+// Radon with Helium builds. `.invalid` never resolves, so update checks fail.
+constexpr std::string_view kUpdateBaseUrl = "https://updates.radon.invalid/";
 constexpr const char kUpdatePath[] =
 #if BUILDFLAG(IS_MAC)
     "mac/appcast-" CPU_ARCH_STR ".xml";

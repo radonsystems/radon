@@ -1,18 +1,18 @@
 [
   {
     "name": "IDS_SETTINGS_PERFORMANCE_MEMORY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Helium fast. Your inactive tabs automatically become active again when you go back to them.",
-    "message": "Helium libera memoria das pestanas inactivas. Isto proporciónalles máis recursos do computador ás pestanas activas e a outras aplicacións, e mantén Helium rápido. As súas pestanas inactivas volven activarse automaticamente cando volve a elas."
+    "source": "Radon frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Radon fast. Your inactive tabs automatically become active again when you go back to them.",
+    "message": "Radon libera memoria das pestanas inactivas. Isto proporciónalles máis recursos do computador ás pestanas activas e a outras aplicacións, e mantén Radon rápido. As súas pestanas inactivas volven activarse automaticamente cando volve a elas."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_BATTERY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
-    "message": "Helium conserva a enerxía da batería limitando a actividade en segundo plano e os efectos visuais, como o desprazamento suave e as taxas de fotogramas de vídeo."
+    "source": "Radon conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
+    "message": "Radon conserva a enerxía da batería limitando a actividade en segundo plano e os efectos visuais, como o desprazamento suave e as taxas de fotogramas de vídeo."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_PRELOAD_TOGGLE_SUMMARY",
-    "source": "Helium preloads pages which makes browsing and searching faster.",
-    "message": "Helium precarga páxinas, o que fai que a navegación e as buscas sexan máis rápidas."
+    "source": "Radon preloads pages which makes browsing and searching faster.",
+    "message": "Radon precarga páxinas, o que fai que a navegación e as buscas sexan máis rápidas."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_TAB_DISCARDING_EXCEPTIONS_ADD_DIALOG_HELP",
@@ -31,9 +31,9 @@
   },
   {
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
-    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "message": "Importado de <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "feminine": "Importada de <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
+    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Radon</ex></ph>",
+    "message": "Importado de <ph name=\"BROWSER_NAME\">$1<ex>Radon</ex></ph>",
+    "feminine": "Importada de <ph name=\"BROWSER_NAME\">$1<ex>Radon</ex></ph>"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
@@ -77,8 +77,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
-    "message": "Cando está activado, Helium poderá conectarse a servizos web de forma anónima para ofrecer funcionalidades adicionais. Cando está desactivado, as funcións adicionais non funcionarán."
+    "source": "When enabled, Radon will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
+    "message": "Cando está activado, Radon poderá conectarse a servizos web de forma anónima para ofrecer funcionalidades adicionais. Cando está desactivado, as funcións adicionais non funcionarán."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
@@ -157,8 +157,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "Cando está activado, Helium enviará as descargas e actualizacións de extensións a través dun proxy para protexer a súa privacidade. Cando está desactivado, a descarga e actualización de extensións non funcionará."
+    "source": "When enabled, Radon will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Cando está activado, Radon enviará as descargas e actualizacións de extensións a través dun proxy para protexer a súa privacidade. Cando está desactivado, a descarga e actualización de extensións non funcionará."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE",
@@ -167,8 +167,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Helium obterá unha lista de bangs que axudan a navegar por Internet máis rápido, como !w ou !gh. Cando está desactivado, os bangs non funcionarán."
+    "source": "Radon will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Radon obterá unha lista de bangs que axudan a navegar por Internet máis rápido, como !w ou !gh. Cando está desactivado, os bangs non funcionarán."
   },
   {
     "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HELIUM",
@@ -182,8 +182,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Helium obterá os ficheiros de dicionario usados para a corrección ortográfica cando se soliciten. Cando está desactivado, a corrección ortográfica non funcionará."
+    "source": "Radon will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Radon obterá os ficheiros de dicionario usados para a corrección ortográfica cando se soliciten. Cando está desactivado, a corrección ortográfica non funcionará."
   },
   {
     "name": "IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION",
@@ -197,8 +197,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
-    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium obterá listas de filtros actualizadas para uBlock Origin. Todas as solicitudes de listas pasan por un proxy para protexer a súa privacidade. Cando está desactivado, cargaranse as listas de filtros predeterminadas desde o almacenamento local, que só se actualizan xunto con Helium. As listas de filtros opcionais solicitaranse sen proxy."
+    "source": "Radon will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Radon. Optional filter lists will be requested without proxying.",
+    "message": "Radon obterá listas de filtros actualizadas para uBlock Origin. Todas as solicitudes de listas pasan por un proxy para protexer a súa privacidade. Cando está desactivado, cargaranse as listas de filtros predeterminadas desde o almacenamento local, que só se actualizan xunto con Radon. As listas de filtros opcionais solicitaranse sen proxy."
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -232,8 +232,8 @@
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
-    "source": "When you type in the address bar, Helium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
-    "message": "Cando escribe na barra de enderezos, Helium envía o que escribe ao seu motor de busca predeterminado para obter suxestións. Isto está desactivado en modo de incógnito."
+    "source": "When you type in the address bar, Radon sends what you type to your default search engine to get suggestions. This is off in Incognito.",
+    "message": "Cando escribe na barra de enderezos, Radon envía o que escribe ao seu motor de busca predeterminado para obter suxestións. Isto está desactivado en modo de incógnito."
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_HELIUM",
@@ -277,13 +277,13 @@
   },
   {
     "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
-    "source": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
-    "message": "Helium non gardará nada sobre a súa navegación en modo de incógnito, pero as descargas e os marcadores permanecerán. A súa navegación non deixará rastros neste dispositivo e outros usuarios non poderán ver a súa actividade."
+    "source": "Radon will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
+    "message": "Radon non gardará nada sobre a súa navegación en modo de incógnito, pero as descargas e os marcadores permanecerán. A súa navegación non deixará rastros neste dispositivo e outros usuarios non poderán ver a súa actividade."
   },
   {
     "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
-    "source": "Helium component",
-    "message": "Compoñente de Helium"
+    "source": "Radon component",
+    "message": "Compoñente de Radon"
   },
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT",
@@ -367,8 +367,8 @@
   },
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
-    "source": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
-    "message": "Non se pode establecer Helium como predeterminado porque non se atopou ningún ficheiro <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> en ningún dos seguintes directorios: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
+    "source": "Radon cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
+    "message": "Non se pode establecer Radon como predeterminado porque non se atopou ningún ficheiro <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> en ningún dos seguintes directorios: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
   },
   {
     "name": "IDS_SETTINGS_CHOOSE_CUSTOM_AVATAR_FILE",
@@ -427,8 +427,8 @@
   },
   {
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_MESSAGE",
-    "source": "Helium needs Full Disk Access to import your Bookmarks from Safari.",
-    "message": "Helium necesita acceso completo ao disco para importar os teus marcadores desde Safari."
+    "source": "Radon needs Full Disk Access to import your Bookmarks from Safari.",
+    "message": "Radon necesita acceso completo ao disco para importar os teus marcadores desde Safari."
   },
   {
     "name": "IDS_IMPORT_FULL_DISK_ACCESS_DIALOG_LINK",
@@ -682,8 +682,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Helium comprobará automaticamente se hai actualizacións e instalaráas. Isto inclúe actualizacións do navegador e de compoñentes. Recomendamos manter esta opción activada para garantir que reciba as funcións máis recentes e as actualizacións de seguridade."
+    "source": "Radon will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Radon comprobará automaticamente se hai actualizacións e instalaráas. Isto inclúe actualizacións do navegador e de compoñentes. Recomendamos manter esta opción activada para garantir que reciba as funcións máis recentes e as actualizacións de seguridade."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
@@ -692,8 +692,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
-    "message": "Helium comprobará automaticamente se hai actualizacións de compoñentes e instalaráas. Recomendamos manter esta opción activada. En Linux, as actualizacións do navegador son xestionadas polo xestor de paquetes da súa distribución. Comprobe se hai actualizacións do paquete de Helium polo menos unha vez á semana."
+    "source": "Radon will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Radon package updates at least every week.",
+    "message": "Radon comprobará automaticamente se hai actualizacións de compoñentes e instalaráas. Recomendamos manter esta opción activada. En Linux, as actualizacións do navegador son xestionadas polo xestor de paquetes da súa distribución. Comprobe se hai actualizacións do paquete de Radon polo menos unha vez á semana."
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE_OTHER_TABS",
@@ -822,8 +822,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_DESCRIPTION",
-    "source": "Choose whether Helium can ask to send crash reports or send them automatically. Disabling reports will delete all pending reports.",
-    "message": "Escolla se Helium pode preguntar para enviar informes de fallos ou envialos automaticamente. Desactivar os informes eliminará todos os informes pendentes."
+    "source": "Choose whether Radon can ask to send crash reports or send them automatically. Disabling reports will delete all pending reports.",
+    "message": "Escolla se Radon pode preguntar para enviar informes de fallos ou envialos automaticamente. Desactivar os informes eliminará todos os informes pendentes."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_CRASH_REPORTING_DISABLED",
@@ -847,13 +847,13 @@
   },
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_DESCRIPTION",
-    "source": "Helium closed unexpectedly. A crash report could help us fix the issue you ran into and prevent it from happening again.",
-    "message": "Helium pechouse inesperadamente. Un informe de fallos podería axudarnos a resolver o problema que atopou e evitar que volva ocorrer."
+    "source": "Radon closed unexpectedly. A crash report could help us fix the issue you ran into and prevent it from happening again.",
+    "message": "Radon pechouse inesperadamente. Un informe de fallos podería axudarnos a resolver o problema que atopou e evitar que volva ocorrer."
   },
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_PRIVACY",
-    "source": "A crash report may incidentally include some sensitive data present in Helium's memory at the time of crash.",
-    "message": "Un informe de fallos pode incluír de xeito incidental algúns datos sensibles presentes na memoria de Helium no momento do fallo."
+    "source": "A crash report may incidentally include some sensitive data present in Radon's memory at the time of crash.",
+    "message": "Un informe de fallos pode incluír de xeito incidental algúns datos sensibles presentes na memoria de Radon no momento do fallo."
   },
   {
     "name": "IDS_HELIUM_CRASH_REPORTING_DIALOG_OPTIONAL",
@@ -872,8 +872,8 @@
   },
   {
     "name": "IDS_CRASH_DISABLED_MESSAGE",
-    "source": "Crash reporting is disabled in Helium settings or by policy.",
-    "message": "Os informes de fallos están desactivados na configuración de Helium ou por política."
+    "source": "Crash reporting is disabled in Radon settings or by policy.",
+    "message": "Os informes de fallos están desactivados na configuración de Radon ou por política."
   },
   {
     "name": "IDS_CRASH_BUG_LINK_LABEL",
@@ -902,8 +902,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PAGE_TITLE",
-    "source": "Helium Setup",
-    "message": "Configuración de Helium"
+    "source": "Radon Setup",
+    "message": "Configuración de Radon"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_BUTTON_USE_DEFAULTS",
@@ -917,18 +917,18 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TITLE",
-    "source": "Helium Partner",
-    "message": "Socio de Helium"
+    "source": "Radon Partner",
+    "message": "Socio de Radon"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PARTNER_TOOLTIP",
-    "source": "Paying for this service will support the development of Helium.",
-    "message": "Pagar por este servizo apoiará o desenvolvemento de Helium."
+    "source": "Paying for this service will support the development of Radon.",
+    "message": "Pagar por este servizo apoiará o desenvolvemento de Radon."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_GREETING",
-    "source": "Meet Helium",
-    "message": "Coñeza Helium"
+    "source": "Meet Radon",
+    "message": "Coñeza Radon"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_TITLE",
@@ -952,7 +952,7 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_CONNECTION_DESC",
-    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Helium will not make any web requests.",
+    "source": "Helium services provide additional functionality, such as: extension downloads, native !bangs, filter list updates, and browser updates. When disabled, none of these features will work, but Radon will not make any web requests.",
     "message": "Os servizos de Helium proporcionan funcionalidades adicionais, como: descargas de extensións, !bangs nativos, actualizacións de listas de filtros e actualizacións do navegador. Cando están desactivados, ningunha destas funcións funcionará, pero Helium non fará ningunha solicitude web."
   },
   {
@@ -962,8 +962,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_BANGS_DESC",
-    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Helium obterá unha lista de bangs que o axudan a navegar pola Internet máis rápido, como !w ou !gh. Cando está desactivado, os bangs non funcionarán."
+    "source": "Radon will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Radon obterá unha lista de bangs que o axudan a navegar pola Internet máis rápido, como !w ou !gh. Cando está desactivado, os bangs non funcionarán."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_TITLE",
@@ -972,8 +972,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_EXTENSIONS_DESC",
-    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "Cando está activado, Helium usará un proxy para as descargas e actualizacións de extensións co fin de protexer a súa privacidade. Cando está desactivado, non se poderán descargar nin actualizar extensións."
+    "source": "When enabled, Radon will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Cando está activado, Radon usará un proxy para as descargas e actualizacións de extensións co fin de protexer a súa privacidade. Cando está desactivado, non se poderán descargar nin actualizar extensións."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_TITLE",
@@ -982,8 +982,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_UBLOCK_DESC",
-    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium obterá listas de filtros actualizadas para uBlock Origin. Todas as solicitudes ás listas pasan por un proxy para protexer a súa privacidade. Cando está desactivado, as listas de filtros predeterminadas cargaranse do almacenamento local e só se actualizan xunto con Helium. As listas de filtros opcionais solicitaranse sen usar proxy."
+    "source": "Radon will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Radon. Optional filter lists will be requested without proxying.",
+    "message": "Radon obterá listas de filtros actualizadas para uBlock Origin. Todas as solicitudes ás listas pasan por un proxy para protexer a súa privacidade. Cando está desactivado, as listas de filtros predeterminadas cargaranse do almacenamento local e só se actualizan xunto con Radon. As listas de filtros opcionais solicitaranse sen usar proxy."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE",
@@ -992,8 +992,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC",
-    "source": "Helium will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Helium buscará automaticamente actualizacións e instalaraas. Isto inclúe actualizacións do navegador e dos compoñentes. Recomendamos manter esta opción activada para asegurarse de recibir as últimas funcións e actualizacións de seguridade."
+    "source": "Radon will automatically check for updates and install them. This includes browser and component updates. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Radon buscará automaticamente actualizacións e instalaraas. Isto inclúe actualizacións do navegador e dos compoñentes. Recomendamos manter esta opción activada para asegurarse de recibir as últimas funcións e actualizacións de seguridade."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_TITLE_LINUX",
@@ -1002,8 +1002,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_AUTOUPDATES_DESC_LINUX",
-    "source": "Helium will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Helium package updates at least every week.",
-    "message": "Helium buscará automaticamente actualizacións dos compoñentes e instalaraas. Recomendamos manter esta opción activada. En Linux, as actualizacións do navegador xestiónaas o xestor de paquetes da súa distribución. Comprobe as actualizacións do paquete de Helium polo menos cada semana."
+    "source": "Radon will automatically check for component updates and install them. We recommend keeping this setting enabled. On Linux, browser updates are handled by your distro's package manager. Please check for Radon package updates at least every week.",
+    "message": "Radon buscará automaticamente actualizacións dos compoñentes e instalaraas. Recomendamos manter esta opción activada. En Linux, as actualizacións do navegador xestiónaas o xestor de paquetes da súa distribución. Comprobe as actualizacións do paquete de Radon polo menos cada semana."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_TITLE",
@@ -1012,8 +1012,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_SPELLCHECK_DESC",
-    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Helium obterá os ficheiros de dicionario usados para a corrección ortográfica cando se soliciten. Cando está desactivado, a corrección ortográfica non funcionará."
+    "source": "Radon will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Radon obterá os ficheiros de dicionario usados para a corrección ortográfica cando se soliciten. Cando está desactivado, a corrección ortográfica non funcionará."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_TITLE",
@@ -1022,7 +1022,7 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SERVICES_INSTANCE_DESC",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Helium settings.",
+    "source": "You can host your own instance of Helium services and use it in your browser instead of the pre-hosted server. If you have one, you can set it in Radon settings.",
     "message": "Pode aloxar a súa propia instancia dos servizos de Helium e usala no seu navegador en lugar do servidor prealoxado. Se ten unha, pode configurala na configuración de Helium."
   },
   {
@@ -1042,8 +1042,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_CATEGORIES_CUSTOM",
-    "source": "A custom search engine. Its privacy wasn't verified by Helium.",
-    "message": "Un motor de busca personalizado. Helium non verificou a súa privacidade."
+    "source": "A custom search engine. Its privacy wasn't verified by Radon.",
+    "message": "Un motor de busca personalizado. Radon non verificou a súa privacidade."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_ENGINES_BING",
@@ -1057,18 +1057,18 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_TITLE",
-    "source": "Ready to switch to Helium?",
-    "message": "Listo para cambiar a Helium?"
+    "source": "Ready to switch to Radon?",
+    "message": "Listo para cambiar a Radon?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_YES_DESC",
-    "source": "Make Helium my default browser.",
-    "message": "Facer de Helium o meu navegador predeterminado."
+    "source": "Make Radon my default browser.",
+    "message": "Facer de Radon o meu navegador predeterminado."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_NO_DESC",
-    "source": "Just trying Helium for now.",
-    "message": "Só estou probando Helium polo momento."
+    "source": "Just trying Radon for now.",
+    "message": "Só estou probando Radon polo momento."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_TITLE",
@@ -1097,8 +1097,8 @@
   },
   {
     "name": "IDS_SETTINGS_NOISE_LINK_DESCRIPTION",
-    "source": "Manage how Helium protects you against fingerprinting",
-    "message": "Xestione como o protexe Helium contra a impresión dixital"
+    "source": "Manage how Radon protects you against fingerprinting",
+    "message": "Xestione como o protexe Radon contra a impresión dixital"
   },
   {
     "name": "IDS_SETTINGS_NOISE_TOGGLE_DESCRIPTION",
@@ -1107,13 +1107,13 @@
   },
   {
     "name": "IDS_SETTINGS_NOISE_DESCRIPTION",
-    "source": "When fingerprinting protection is enabled, Helium adds noise to certain browser features to make it harder for sites to track and profile you. Each site sees consistent randomized information during your browsing session to reduce the chances of detection.",
-    "message": "Cando a protección contra a impresión dixital está activada, Helium engade ruído a certas funcións do navegador para dificultar que os sitios o rastrexen e o perfilen. Cada sitio ve información aleatoria consistente durante a súa sesión de navegación para reducir as posibilidades de detección."
+    "source": "When fingerprinting protection is enabled, Radon adds noise to certain browser features to make it harder for sites to track and profile you. Each site sees consistent randomized information during your browsing session to reduce the chances of detection.",
+    "message": "Cando a protección contra a impresión dixital está activada, Radon engade ruído a certas funcións do navegador para dificultar que os sitios o rastrexen e o perfilen. Cada sitio ve información aleatoria consistente durante a súa sesión de navegación para reducir as posibilidades de detección."
   },
   {
     "name": "IDS_SETTINGS_NOISE_DISCLAIMER",
-    "source": "Fingerprinting cannot be fully prevented, but Helium's analysis defenses make it harder to recover the original fingerprint.",
-    "message": "A impresión dixital non se pode evitar por completo, pero as defensas de análise de Helium dificultan a recuperación da impresión dixital orixinal."
+    "source": "Fingerprinting cannot be fully prevented, but Radon's analysis defenses make it harder to recover the original fingerprint.",
+    "message": "A impresión dixital non se pode evitar por completo, pero as defensas de análise de Radon dificultan a recuperación da impresión dixital orixinal."
   },
   {
     "name": "IDS_SETTINGS_NOISE_CUSTOM_DESCRIPTION",
@@ -1142,8 +1142,8 @@
   },
   {
     "name": "IDS_PAGE_INFO_HELIUM_NOISE_DESCRIPTION",
-    "source": "When fingerprinting protection is enabled, Helium adds noise to certain browser features to make it harder for sites to track and profile you.",
-    "message": "Cando a protección contra a impresión dixital está activada, Helium engade ruído a certas funcións do navegador para dificultar que os sitios o rastrexen e o perfilen."
+    "source": "When fingerprinting protection is enabled, Radon adds noise to certain browser features to make it harder for sites to track and profile you.",
+    "message": "Cando a protección contra a impresión dixital está activada, Radon engade ruído a certas funcións do navegador para dificultar que os sitios o rastrexen e o perfilen."
   },
   {
     "name": "IDS_PAGE_INFO_HELIUM_NOISE_BREAKAGE",
@@ -1152,8 +1152,8 @@
   },
   {
     "name": "IDS_PAGE_INFO_HELIUM_NOISE_GLOBALLY_DISABLED",
-    "source": "Fingerprinting protection is turned off in Helium settings.",
-    "message": "A protección contra a impresión dixital está desactivada na configuración de Helium."
+    "source": "Fingerprinting protection is turned off in Radon settings.",
+    "message": "A protección contra a impresión dixital está desactivada na configuración de Radon."
   },
   {
     "name": "IDS_PAGE_INFO_HELIUM_NOISE_SETTINGS_BUTTON",
@@ -1268,8 +1268,8 @@
   },
   {
     "name": "IDS_SETTINGS_NETWORK_AND_SECURITY_DESCRIPTION",
-    "source": "Manage how Helium connects to sites, what privacy signals are allowed, and more",
-    "message": "Xestionar como se conecta Helium aos sitios, que sinais de privacidade se permiten e máis"
+    "source": "Manage how Radon connects to sites, what privacy signals are allowed, and more",
+    "message": "Xestionar como se conecta Radon aos sitios, que sinais de privacidade se permiten e máis"
   },
   {
     "name": "IDS_SETTINGS_PRIVACY_SIGNALS_SECTION_TITLE",
@@ -1333,13 +1333,13 @@
   },
   {
     "name": "IDS_KEYCHAIN_STARTUP_ERROR",
-    "source": "Helium couldn't access the macOS Keychain. To protect your data, the browser will close. If prompted by macOS, allow access to Helium's encryption key. Quit any other copies of Helium, then reopen it.",
-    "message": "Helium non puido acceder ao Keychain de macOS. Para protexer os seus datos, o navegador pecharase. Se macOS llo solicita, permita o acceso á clave de cifrado de Helium. Peche calquera outra copia de Helium e volva abrilo."
+    "source": "Radon couldn't access the macOS Keychain. To protect your data, the browser will close. If prompted by macOS, allow access to Radon's encryption key. Quit any other copies of Radon, then reopen it.",
+    "message": "Radon non puido acceder ao Keychain de macOS. Para protexer os seus datos, o navegador pecharase. Se macOS llo solicita, permita o acceso á clave de cifrado de Radon. Peche calquera outra copia de Radon e volva abrilo."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_BODY",
-    "source": "Configure Helium to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
-    "message": "Configure Helium ao seu gusto e importe datos doutros navegadores. Faga que se sinta como na casa ou comece a navegar directamente."
+    "source": "Configure Radon to match your taste and import data from other browsers. Make it feel like home or jump straight to browsing.",
+    "message": "Configure Radon ao seu gusto e importe datos doutros navegadores. Faga que se sinta como na casa ou comece a navegar directamente."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_WELCOME_FOOTER",
@@ -1348,8 +1348,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_FINISH_BODY",
-    "source": "The setup is complete, thank you for choosing Helium. Time to enjoy the internet again.",
-    "message": "Completouse a configuración. Grazas por escoller Helium. É hora de volver gozar de Internet."
+    "source": "The setup is complete, thank you for choosing Radon. Time to enjoy the internet again.",
+    "message": "Completouse a configuración. Grazas por escoller Radon. É hora de volver gozar de Internet."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_SEARCH_TITLE",
@@ -1363,13 +1363,13 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_DEFAULT_BROWSER_SUBTITLE",
-    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Helium by default?",
-    "message": "Máis privacidade, velocidade e comodidade. Todo cun clic. Quere que as ligazóns se abran en Helium de forma predeterminada?"
+    "source": "Better privacy, speed, and comfort. All in one click. Wanna make links open in Radon by default?",
+    "message": "Máis privacidade, velocidade e comodidade. Todo cun clic. Quere que as ligazóns se abran en Radon de forma predeterminada?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_SUBTITLE",
-    "source": "Helium doesn't have a built-in password manager. Would you like to install one from the Web Store?",
-    "message": "Helium non ten un xestor de contrasinais integrado. Quere instalar un desde a Web Store?"
+    "source": "Radon doesn't have a built-in password manager. Would you like to install one from the Web Store?",
+    "message": "Radon non ten un xestor de contrasinais integrado. Quere instalar un desde a Web Store?"
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_PROTON_PASS",
@@ -1383,8 +1383,8 @@
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ONE_PASSWORD",
-    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Helium without extra configuration.",
-    "message": "Xestor de contrasinais popular, de pagamento e de código pechado. Ofrece almacenamento de datos en Europa ou nos Estados Unidos. Pode non funcionar correctamente con Helium sen configuración adicional."
+    "source": "Popular, paid, and closed-source password manager. Offers data storage in Europe or US. May not work correctly with Radon without extra configuration.",
+    "message": "Xestor de contrasinais popular, de pagamento e de código pechado. Ofrece almacenamento de datos en Europa ou nos Estados Unidos. Pode non funcionar correctamente con Radon sen configuración adicional."
   },
   {
     "name": "IDS_HELIUM_ONBOARDING_PASSWORD_MANAGERS_ICLOUD_PASSWORDS",

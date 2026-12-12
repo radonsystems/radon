@@ -45,11 +45,11 @@
  
 +      <!-- Helium updates that need the user's approval -->
 +      <if expr="is_macosx">
-+        <message name="IDS_HELIUM_APPROVE_UPDATE_MENU_ITEM" desc="App menu item that installs a Helium update that couldn't be installed automatically. macOS may ask for an administrator password. Mac-only.">
-+          Update Helium
++        <message name="IDS_HELIUM_APPROVE_UPDATE_MENU_ITEM" desc="App menu item that installs a Radon update that couldn't be installed automatically. macOS may ask for an administrator password. Mac-only.">
++          Update Radon
 +        </message>
-+        <message name="IDS_HELIUM_APPROVE_UPDATE_STATUS" desc="Status on the About page when a Helium update is waiting for the user to install it from the app menu. Mac-only.">
-+          Version <ph name="VERSION">$1<ex>0.22.1.1</ex></ph> needs your approval to install. Choose "Update Helium" in the menu to continue.
++        <message name="IDS_HELIUM_APPROVE_UPDATE_STATUS" desc="Status on the About page when a Radon update is waiting for the user to install it from the app menu. Mac-only.">
++          Version <ph name="VERSION">$1<ex>0.22.1.1</ex></ph> needs your approval to install. Choose "Update Radon" in the menu to continue.
 +        </message>
 +      </if>
 +

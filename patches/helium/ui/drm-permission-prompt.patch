@@ -12,9 +12,9 @@
 +        Use Widevine to play protected content
 +      </message>
 +      <message name="IDS_HELIUM_DRM_INSTALL_EXPLANATION" desc="Privacy explanation for first-time DRM installation">
-+        Widevine is closed-source DRM software from Google. Some sites need it to play protected content. If you allow this, Helium will install it now and ask again before another site uses it. Sites that use Widevine will be able to see which protected formats your device supports, which could help them fingerprint and track you.
++        Widevine is closed-source DRM software from Google. Some sites need it to play protected content. If you allow this, Radon will install it now and ask again before another site uses it. Sites that use Widevine will be able to see which protected formats your device supports, which could help them fingerprint and track you.
 +
-+By installing Widevine, you agree to Google's terms of use. Helium is unable to inspect or verify the contents of the Widevine component, and is not responsible for any loss or damage from your use of it.
++By installing Widevine, you agree to Google's terms of use. Radon is unable to inspect or verify the contents of the Widevine component, and is not responsible for any loss or damage from your use of it.
 +      </message>
 +      <message name="IDS_HELIUM_DRM_PLAYBACK_EXPLANATION" desc="Privacy explanation for DRM playback">
 +        This site will be able to see which protected formats your device supports, which could help it fingerprint and track you. Allow only if you trust this site.
@@ -35,7 +35,7 @@
 +        Open Helium services
 +      </message>
 +      <message name="IDS_HELIUM_DRM_RELAUNCH_MESSAGE" desc="Shown in the Widevine prompt when the browser has to relaunch before it can use the installed Widevine">
-+        Relaunch Helium to finish installing Widevine.
++        Relaunch Radon to finish installing Widevine.
 +      </message>
 +
        <message name="IDS_PASSWORD_MANAGER_ACCOUNT_CHOOSER_TITLE" desc="The title of the account chooser dialog.">

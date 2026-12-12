@@ -24,7 +24,7 @@
 +      Allow connecting to Helium services
 +    </message>
 +    <message name="IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION" desc="Description of the toggle for enabling/disabling of all Helium services">
-+      When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.
++      When enabled, Radon will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.
 +    </message>
 +    <message name="IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE" desc="Text input for overriding the Helium services server">
 +      Use your own instance of Helium services
